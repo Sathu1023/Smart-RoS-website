@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Valai Ilai – Partnership Proposal</title>
+<style>
+  /* ── Reset ── */
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4ede6;
+    color: #1a0a04;
+  }
+  a { text-decoration: none; color: inherit; }
+
+  /* ── Wrapper ── */
+  .wrapper {
+    max-width: 620px;
+    margin: 30px auto;
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 40px rgba(0,0,0,.12);
+  }
+
+  /* ── Hero banner ── */
+  .hero {
+    background: linear-gradient(135deg, #0b0807 0%, #2a1208 50%, #1a0a04 100%);
+    padding: 40px 32px 32px;
+    text-align: center;
+  }
+  .hero .logo-mark {
+    font-size: 56px;
+    display: block;
+    margin-bottom: 10px;
+  }
+  .hero h1 {
+    color: #ff8a1f;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: .03em;
+    font-style: italic;
+  }
+  .hero .sub {
+    color: #c9b8a8;
+    font-size: 13px;
+    letter-spacing: .3em;
+    text-transform: uppercase;
+    margin-top: 4px;
+  }
+  .hero .tagline {
+    color: #fff;
+    font-size: 15px;
+    margin-top: 16px;
+    line-height: 1.6;
+    opacity: .9;
+  }
+
+  /* ── Content sections ── */
+  .section {
+    padding: 28px 32px;
+    border-bottom: 1px solid #f0e8e0;
+  }
+  .section:last-child { border-bottom: 0; }
+  .section h2 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #ff5e00;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .section p {
+    font-size: 14px;
+    line-height: 1.75;
+    color: #3a2010;
+  }
+
+  /* ── Feature pills ── */
+  .pill-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .pill {
+    background: #fff5eb;
+    border: 1px solid #ffb066;
+    border-radius: 99px;
+    padding: 6px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #c24500;
+  }
+
+  /* ── Stats row ── */
+  .stats {
+    display: flex;
+    gap: 0;
+    text-align: center;
+    margin: 20px 0 0;
+  }
+  .stat {
+    flex: 1;
+    padding: 16px 8px;
+    background: #0b0807;
+    color: #fff;
+  }
+  .stat:first-child { border-radius: 12px 0 0 12px; }
+  .stat:last-child  { border-radius: 0 12px 12px 0; }
+  .stat b   { display: block; font-size: 26px; color: #ff8a1f; font-weight: 800; }
+  .stat span{ font-size: 11px; color: #c9b8a8; letter-spacing: .05em; }
+
+  /* ── Menu preview ── */
+  .menu-items {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .menu-item {
+    background: #fff5eb;
+    border: 1px solid #ffdfc0;
+    border-radius: 12px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .menu-item .icon { font-size: 28px; }
+  .menu-item .info .name  { font-size: 13px; font-weight: 600; }
+  .menu-item .info .price { font-size: 14px; font-weight: 700; color: #ff5e00; }
+
+  /* ── CTA button ── */
+  .cta-block {
+    text-align: center;
+    padding: 32px;
+    background: linear-gradient(135deg, #fff8f3, #fff);
+  }
+  .cta-block p { font-size: 14px; color: #5a3010; margin-bottom: 20px; line-height: 1.6; }
+  .cta-btn {
+    display: inline-block;
+    background: linear-gradient(#ff8a1f, #ff5e00);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 14px 32px;
+    border-radius: 14px;
+    letter-spacing: .02em;
+    box-shadow: 0 4px 20px rgba(255,94,0,.35);
+  }
+  .cta-btn:hover { opacity: .9; }
+
+  /* ── Footer ── */
+  .footer {
+    background: #0b0807;
+    color: #c9b8a8;
+    text-align: center;
+    font-size: 12px;
+    padding: 20px 24px;
+    line-height: 1.8;
+  }
+  .footer a { color: #ff8a1f; }
+
+  @media (max-width: 480px) {
+    .wrapper    { margin: 0; border-radius: 0; }
+    .menu-items { grid-template-columns: 1fr; }
+    .stats      { flex-direction: column; }
+    .stat:first-child { border-radius: 12px 12px 0 0; }
+    .stat:last-child  { border-radius: 0 0 12px 12px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrapper">
+
+  <!-- Hero -->
+  <div class="hero">
+    <span class="logo-mark">🍃</span>
+    <h1>VALAI ILAI</h1>
+    <div class="sub">3D Kitchen · Live Food Platform</div>
+    <p class="tagline">
+      We're transforming how restaurants reach customers —<br />
+      <strong style="color:#ff8a1f">real-time menus, live stock, instant WhatsApp orders.</strong>
+    </p>
+    <div class="stats">
+      <div class="stat"><b>₹0</b><span>SETUP FEE</span></div>
+      <div class="stat"><b>5 min</b><span>ONBOARDING</span></div>
+      <div class="stat"><b>24/7</b><span>LIVE ORDERS</span></div>
+    </div>
+  </div>
+
+  <!-- Why Partner -->
+  <div class="section">
+    <h2>🤝 Why Partner With Us?</h2>
+    <p>
+      Valai Ilai 3D Kitchen is building the most transparent food ordering experience
+      in the region. Customers see <strong>live stock</strong>, order via <strong>WhatsApp in one tap</strong>,
+      and track their order in real time — no apps to install, no commissions to third-party platforms.
+    </p>
+    <div class="pill-row">
+      <span class="pill">📲 WhatsApp Orders</span>
+      <span class="pill">📊 Live Stock Display</span>
+      <span class="pill">🎯 Direct to Kitchen</span>
+      <span class="pill">💰 Zero Commission</span>
+      <span class="pill">🕒 Real-Time Tracking</span>
+      <span class="pill">📱 Mobile + Web</span>
+    </div>
+  </div>
+
+  <!-- How It Works -->
+  <div class="section">
+    <h2>⚡ How It Works</h2>
+    <p>
+      1️⃣ &nbsp;<strong>Send us your menu</strong> — name, price, category, stock count.<br />
+      2️⃣ &nbsp;We <strong>list your dishes live</strong> on the platform within 24 hours.<br />
+      3️⃣ &nbsp;Customers browse, add to cart, and <strong>WhatsApp you directly</strong>.<br />
+      4️⃣ &nbsp;You <strong>receive orders instantly</strong> — no middlemen, no extra fees.
+    </p>
+  </div>
+
+  <!-- Sample Menu -->
+  <div class="section">
+    <h2>🍽️ Sample Menu Display</h2>
+    <p style="margin-bottom:0">Here's how your dishes will look on our platform:</p>
+    <div class="menu-items">
+      <div class="menu-item">
+        <span class="icon">🍛</span>
+        <div class="info">
+          <div class="name">Chicken Biryani</div>
+          <div class="price">₹299 &nbsp;<small style="font-size:11px;color:#22c55e">✓ In Stock</small></div>
+        </div>
+      </div>
+      <div class="menu-item">
+        <span class="icon">🥘</span>
+        <div class="info">
+          <div class="name">Chicken Kottu</div>
+          <div class="price">₹249 &nbsp;<small style="font-size:11px;color:#f5b82e">⚠ Low Stock</small></div>
+        </div>
+      </div>
+      <div class="menu-item">
+        <span class="icon">🍜</span>
+        <div class="info">
+          <div class="name">Veg Noodles</div>
+          <div class="price">₹199 &nbsp;<small style="font-size:11px;color:#22c55e">✓ In Stock</small></div>
+        </div>
+      </div>
+      <div class="menu-item">
+        <span class="icon">🍗</span>
+        <div class="info">
+          <div class="name">Grilled Chicken</div>
+          <div class="price">₹349 &nbsp;<small style="font-size:11px;color:#22c55e">✓ In Stock</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-block">
+    <p>
+      Ready to <strong>grow your restaurant</strong> with zero effort?<br />
+      Reply to this email or WhatsApp us and we'll onboard you <strong>today — free.</strong>
+    </p>
+    <a class="cta-btn" href="https://wa.me/919876543210?text=Hi%20Valai%20Ilai!%20I%20want%20to%20list%20my%20restaurant.">
+      💬 &nbsp;Message Us on WhatsApp
+    </a>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <strong style="color:#ff8a1f">Valai Ilai 3D Kitchen</strong><br />
+    123, Main Street, Chennai – 600001<br />
+    📞 +91 98765 43210 &nbsp;|&nbsp; 🕐 10 AM – 10 PM<br />
+    <a href="https://instagram.com/valaiilai">Instagram</a> &nbsp;•&nbsp;
+    <a href="https://facebook.com/valaiilai">Facebook</a><br /><br />
+    <small style="opacity:.6">
+      You received this because you are a restaurant owner or food business.
+      To stop receiving: reply "REMOVE".
+    </small>
+  </div>
+
+</div>
+</body>
+</html>
