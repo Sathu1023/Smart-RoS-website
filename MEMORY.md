@@ -69,3 +69,13 @@ Customer-facing restaurant ordering web & mobile-responsive promo/template appli
 - **Why no UPI/GPay?** User explicitly requested only **Card Payment (Visa/Mastercard/RuPay + Expiry/CVV + OTP)** and **Cash on Delivery (with Call Verification)**.
 - **Why no Admin button in Customer UI?** Admin will be delivered as a **separate mobile app**, so customer UI must stay clean.
 - **Why different WhatsApp/Call styles on Web vs Mobile?** User requested wide buttons on Web (`Order via WhatsApp` / `Call to Order`) and compact circular icons only on Mobile view.
+
+(End of file - total 71 lines)
+
+### [2026-11-28 05:55] Created design folder structure and UI screens
+- **Task:** Create SuperAdminDashboard, SuperAdminWebsite, RestaurantAdminMobile, RestaurantAdminWeb files and directories as per user request.
+- **Files changed:** D:/Intern OFF/ROS/design/super admin/website/SuperAdminDashboard.jsx; D:/Intern OFF/ROS/design/super admin/website/SuperAdminWebsite.jsx; D:/Intern OFF/ROS/design/restaurant admin mobile view/mobile/RestaurantAdminMobile.jsx; D:/Intern OFF/ROS/design/restaurant admin mobile view/web/RestaurantAdminWeb.jsx
+- **What changed:** Added four React component files with basic scaffold code and created corresponding directories.
+- **Why:** To provide UI design scaffolding for Super Admin and Restaurant Admin mobile/web views.
+- **Verified:** Files written successfully (no errors).
+- **Pending / Notes:** none
